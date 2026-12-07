@@ -1,5 +1,5 @@
 name: OCI A1 Sniper
-
+# Refresh workflow schedule
 # Safe for public repos:
 #  - every account-specific value is a SECRET (secrets are masked in logs, vars are not)
 #  - no pull_request trigger, so forks can never get the secrets
